@@ -1,2 +1,1 @@
-# atg-cn
-Arithmetic Tensor Geometry Done Right 中文译本
+出于兴趣, 采用 DSH 生成了译文，仅初步翻译和粗略扫视. 若有翻译不当或错误，请不吝指出.
